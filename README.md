@@ -1,2 +1,24 @@
-# TITAN-v250-AAS-Android
-TITAN T250 — Android APK (Chaquopy + Flask). Data locked to AAS. Port 9789. Completely new icon. TTT hard-lock unlocked.
+# TITAN T250 (v2.5.50) — Android APK (AAS)
+
+TITAN **T250 / v2.5.50 AUTO EXECUTION RECOVERY** as a **self-contained Android APK**.
+
+- Full modular Flask engine (numpy, pandas, flask, waitress) via **Chaquopy**
+- Data locked to **Internal Storage / AAS**
+- Server port **9789** (no conflict with previous Titan APKs)
+- Completely new app icon & logo
+- TTT hard-lock unlocked at build time
+
+## Build APK
+
+1. Upload `T250.zip` to the **root** of this repository
+2. Go to **Actions** → **Build Titan T250 AAS APK** → **Run workflow**
+3. Wait ~15–25 min
+4. Download the APK from **Artifacts** or the **Release**
+
+## Install
+
+1. Uninstall any previous Titan app with the same package if needed
+2. Install the APK
+3. Grant **All files access** (Android 11+)
+4. Wait 30–90 seconds for the engine to boot
+5. Data & logs: `/storage/emulated/0/AAS/`
